@@ -61,6 +61,14 @@
 
 ---
 
+## 安装方式
+
+```text
+git clone --depth 1 https://github.com/qianyuning/graphic-plant-totems.git ~/.codex/skills/graphic-plant-totems
+```
+
+---
+
 
 ## 使用方式
 
