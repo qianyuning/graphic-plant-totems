@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphic Plant Totems"
+  short_description: "将植物名称或照片重构成图腾式平面植物插画"
+  default_prompt: "Use $graphic-plant-totems to turn this plant into a square graphic plant totem; default to Abstract Mode unless I explicitly request Concrete Mode."
